@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FENCEGUARD.EXE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="loadingScreen" class="loading-screen">
+  <div class="loading-box">
+    <div class="loading-bar"><div id="loadingProgress"></div></div>
+    <div class="loading-text">LOADING...</div>
+    <div class="loading-subtext">FENCEGUARD.EXE</div>
+  </div>
+</section>
+
+<section id="landingPage" class="cyber-landing hidden">
+  <div class="star star-1">✦</div><div class="star star-2">✧</div>
+  <div class="star star-3">✦</div><div class="star star-4">✧</div>
+  <div class="star star-5">✦</div><div class="star star-6">✧</div>
+  <div class="star star-7">✦</div>
+
+  <div class="arcade-frame">
+    <div class="arcade-top">
+      <div class="pixel-squares">■ ■ ■</div>
+      <div>SYSTEM // ONLINE</div>
+      <div class="pixel-squares">■ ■ ■</div>
+    </div>
+
+    <div class="cyber-screen">
+      <div class="cyber-sky">
+        <div class="moon">◇</div>
+        <div class="cloud cloud-1"></div><div class="cloud cloud-2"></div><div class="cloud cloud-3"></div>
+        <div class="mountain mountain-back"></div>
+        <div class="mountain mountain-mid"></div>
+        <div class="mountain mountain-front"></div>
+      </div>
+
+      <div class="cyber-title">
+        <div class="title-decoration">◆ ───── ◆</div>
+        <h1>FENCEGUARD</h1>
+        <div class="exe-title">.EXE</div>
+        <div class="cyber-subtitle">CYBER PERIMETER</div>
+      </div>
+
+      <div class="security-core">
+        <div class="pixel-shield-cyber">
+          <div class="shield-cross-horizontal"></div>
+          <div class="shield-cross-vertical"></div>
+        </div>
+        <div class="pixel-fence">
+          <div class="fence-post post-1"></div><div class="fence-post post-2"></div>
+          <div class="fence-post post-3"></div><div class="fence-post post-4"></div>
+          <div class="fence-post post-5"></div>
+          <div class="fence-wire wire-1"></div><div class="fence-wire wire-2"></div>
+          <div class="fence-wire wire-3"></div>
+        </div>
+        <div class="network-signal signal-left"><span></span><span></span><span></span></div>
+        <div class="network-signal signal-right"><span></span><span></span><span></span></div>
+      </div>
+
+      <div class="cyber-ready"><span class="ready-arrow">▶</span> SYSTEM READY <span class="ready-dot"></span></div>
+
+      <button class="cyber-start" onclick="enterDashboard()">ENTER SYSTEM</button>
+      <div class="ready-text">ARE YOU READY?</div>
+
+      <div class="cyber-menu">
+        <div class="menu-item selected"><span>▶</span> ONLINE STATUS</div>
+        <div class="menu-item"><span>◆</span> SECURITY LOG</div>
+        <div class="menu-item"><span>◆</span> CYBER DEFENSE</div>
+        <div class="menu-item"><span>◆</span> INFORMATION</div>
+      </div>
+
+      <div class="feature-icons">
+        <div class="feature-icon"><div class="icon-box">RFID</div><span>RFID</span></div>
+        <div class="feature-icon"><div class="icon-box face-icon">◉</div><span>FACE</span></div>
+        <div class="feature-icon"><div class="icon-box">╬</div><span>FENCE</span></div>
+        <div class="feature-icon"><div class="icon-box wifi-icon">))))</div><span>WI-FI</span></div>
+        <div class="feature-icon"><div class="icon-box cyber-icon">⚡</div><span>CYBER</span></div>
+      </div>
+    </div>
+
+    <div class="arcade-bottom">
+      <div class="d-pad">
+        <div class="dpad-up"></div><div class="dpad-down"></div>
+        <div class="dpad-left"></div><div class="dpad-right"></div><div class="dpad-center"></div>
+      </div>
+      <div class="arcade-message">
+        <div>FENCEGUARD SECURITY NETWORK</div>
+        <small>PHYSICAL + DIGITAL PROTECTION</small>
+      </div>
+      <div class="arcade-buttons"><div class="arcade-button button-a">A</div><div class="arcade-button button-b">B</div></div>
+    </div>
+  </div>
+
+  <div class="cyber-footer"><span>FENCEGUARD.EXE</span><span>VERSION 1.0</span><span>SIH PROJECT</span></div>
+</section>
+
+<section id="dashboard" class="dashboard hidden">
+  <header class="dashboard-header">
+    <div class="brand">
+      <div class="brand-icon">FG</div>
+      <div><div class="brand-name">FENCEGUARD</div><div class="brand-sub">SECURITY COMMAND CENTER</div></div>
+    </div>
+    <div class="system-online"><span class="status-dot"></span> SYSTEM ONLINE</div>
+  </header>
+
+  <main class="dashboard-layout">
+    <aside class="sidebar">
+      <div class="sidebar-title">CONTROL PANEL</div>
+      <button class="nav-item active"><span class="pixel-icon">▣</span>DASHBOARD</button>
+      <button class="nav-item"><span class="pixel-icon">▤</span>RFID ACCESS</button>
+      <button class="nav-item"><span class="pixel-icon">◉</span>FACE VERIFY</button>
+      <button class="nav-item"><span class="pixel-icon">╬</span>FENCE MONITOR</button>
+      <button class="nav-item cyber-nav"><span class="pixel-icon">⚡</span>CYBER SECURITY</button>
+      <button class="nav-item"><span class="pixel-icon">!</span>ALERTS</button>
+      <button class="nav-item"><span class="pixel-icon">▥</span>SECURITY LOG</button>
+      <div class="sidebar-bottom">
+        <div class="tiny-label">NETWORK</div><div class="network-status">WI-FI CONNECTED</div><div class="network-bars">▂▄▆█</div>
+      </div>
+    </aside>
+
+    <section class="content">
+      <div class="page-heading">
+        <div><div class="pixel-label">/ HOME / COMMAND CENTER</div><h2>PERIMETER STATUS</h2></div>
+        <div class="clock" id="clock">00:00:00</div>
+      </div>
+
+      <div class="status-grid">
+        <div class="status-card green-card"><div class="card-icon">✓</div><div><div class="card-label">FENCE STATUS</div><div class="card-value">SECURE</div></div></div>
+        <div class="status-card blue-card"><div class="card-icon">RFID</div><div><div class="card-label">ACCESS TODAY</div><div class="card-value">127</div></div></div>
+        <div class="status-card yellow-card"><div class="card-icon">!</div><div><div class="card-label">TAMPER EVENTS</div><div class="card-value" id="tamperCount">02</div></div></div>
+        <div class="status-card red-card"><div class="card-icon">⚡</div><div><div class="card-label">CYBER THREATS</div><div class="card-value" id="cyberCount">04</div></div></div>
+      </div>
+
+      <div class="main-grid">
+        <div class="pixel-panel">
+          <div class="panel-header"><span>LIVE SECURITY EVENTS</span><span class="live">● LIVE</span></div>
+          <div id="eventList" class="event-list">
+            <div class="event"><div class="event-time">18:43</div><div class="event-type danger">CYBER</div><div>UNAUTHORIZED NETWORK</div><div class="event-status danger">ALERT</div></div>
+            <div class="event"><div class="event-time">18:43</div><div class="event-type danger">CYBER</div><div>UNAUTHORIZED NETWORK</div><div class="event-status danger">ALERT</div></div>
+            <div class="event"><div class="event-time">18:42</div><div class="event-type success">RFID</div><div>AUTHORIZED ACCESS</div><div class="event-status">OK</div></div>
+            <div class="event"><div class="event-time">18:43</div><div class="event-type success">FACE</div><div>USER VERIFIED</div><div class="event-status">OK</div></div>
+            <div class="event"><div class="event-time">18:47</div><div class="event-type warning">FENCE</div><div>VIBRATION DETECTED</div><div class="event-status">WARN</div></div>
+          </div>
+        </div>
+
+        <div class="pixel-panel cyber-panel">
+          <div class="panel-header"><span>CYBER TAMPERING</span><span class="danger-text">HIGH</span></div>
+          <div class="cyber-warning"><div class="warning-symbol">!</div><div><div class="warning-title">UNAUTHORIZED ACTIVITY</div><div class="warning-sub">NETWORK CONNECTION DETECTED</div></div></div>
+          <div class="cyber-data">
+            <div><span>SOURCE IP</span><strong id="sourceIp">192.168.1.220</strong></div>
+            <div><span>DEVICE</span><strong id="deviceName">UNKNOWN</strong></div>
+            <div><span>TIMESTAMP</span><strong id="incidentTime">18:49:21</strong></div>
+            <div><span>THREAT LEVEL</span><strong class="danger-text">HIGH</strong></div>
+          </div>
+          <button class="block-button" onclick="simulateAttack()">SIMULATE CYBER EVENT</button>
+        </div>
+      </div>
+
+      <div class="pixel-panel">
+        <div class="panel-header"><span>SYSTEM COMPONENTS</span><span>05 / 05 ONLINE</span></div>
+        <div class="components">
+          <div class="component"><div class="component-icon">RFID</div><div><strong>RFID AUTHENTICATION</strong><small>ACCESS CONTROL</small></div><span class="online">ONLINE</span></div>
+          <div class="component"><div class="component-icon">FACE</div><div><strong>FACE RECOGNITION</strong><small>IDENTITY VERIFICATION</small></div><span class="online">ONLINE</span></div>
+          <div class="component"><div class="component-icon">FNC</div><div><strong>FENCE SENSOR</strong><small>PHYSICAL MONITORING</small></div><span class="online">ONLINE</span></div>
+          <div class="component"><div class="component-icon">WIFI</div><div><strong>WI-FI SECURITY</strong><small>NETWORK MONITORING</small></div><span class="online">MONITORING</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
